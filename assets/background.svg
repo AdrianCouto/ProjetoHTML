@@ -1,0 +1,24 @@
+<svg viewBox="0 0 540 960"
+     xmlns="http://www.w3.org/2000/svg"
+     preserveAspectRatio="xMidYMid slice">
+
+    <rect width="540" height="960" fill="#002233"/>
+
+    <path fill="#c94b0a"
+          d="M410 960 C460 800 350 640 410 480 C470 320 350 160 410 0 L540 0 L540 960 Z">
+
+        <animate
+            attributeName="d"
+            dur="6s"
+            repeatCount="indefinite"
+            calcMode="spline"
+            keySplines="0.45 0 0.55 1; 0.45 0 0.55 1"
+            keyTimes="0; 0.5; 1"
+            values="
+            M410 960 C460 800 350 640 410 480 C470 320 350 160 410 0 L540 0 L540 960 Z;
+            M410 960 C350 800 470 640 410 480 C350 320 460 160 410 0 L540 0 L540 960 Z;
+            M410 960 C460 800 350 640 410 480 C470 320 350 160 410 0 L540 0 L540 960 Z
+            "
+        />
+    </path>
+</svg>

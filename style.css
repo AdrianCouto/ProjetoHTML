@@ -1,0 +1,175 @@
+:root {
+    --bg-vidro: rgba(255, 255, 255, 0.1);
+    --borda-sutil: rgba(255, 255, 255, 0.2);
+    --cor-fonte: white;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #181717;
+    background-image: url("assets/background.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    line-height: 1.6;
+    color: var(--cor-fonte);
+    font-family: system-ui, -apple-system, sans-serif;
+    padding: 20px;
+}
+
+header {
+    position: sticky;
+    top: 20px;
+    z-index: 1000;
+}
+
+.boxheader {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 32px;
+    background-color: var(--bg-vidro);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--borda-sutil);
+    border-radius: 40px;
+}
+
+.nomeADR {
+    background: linear-gradient(
+        to top,
+        rgba(255, 255, 255, 0.811),
+        rgba(165, 153, 153, 0.761)
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    text-align: center;
+    font-size: 2rem;
+    margin: 0;
+}
+
+.secao1 {
+    margin: 60px auto;
+    text-align: center;
+}
+
+.tituloHTML {
+    background: linear-gradient(
+        to top,
+        rgba(255, 255, 255, 0.811),
+        rgba(165, 153, 153, 0.761)
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    text-align: center;
+    font-size: 7rem;
+    margin-bottom: 20px;
+    margin-top: 5px;
+    line-height: 1.1;
+}
+
+.botoes-secao1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.botaoproj, .botaogit, .inicio, .projetos, .contato {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    background-color: var(--bg-vidro);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--borda-sutil);
+    color: white;
+    text-decoration: none;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.botaoproj:hover, .botaogit:hover, .inicio:hover, .projetos:hover, .contato:hover {
+    transform: translateY(-3px) scale(1.04);
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.sobreproj {
+    max-width: 900px;
+    margin: 60px auto;
+    text-align: center;
+    padding: 32px 48px;
+    background-color: var(--bg-vidro);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--borda-sutil);
+    color: white;
+    border-radius: 40px;
+}
+
+.sobreproj h2 {
+    font-size: 1.8rem;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.sobreproj p {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.85);
+    margin: 0;
+}
+
+.secao-projetos {
+    padding: 24px 40px;
+    background-color: var(--bg-vidro);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--borda-sutil);
+    color: white;
+    border-radius: 32px;
+    max-width: 1100px;
+    margin: 60px auto;
+}
+
+.secao-projetos > h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.lista-projetos {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.projeto1, .projeto2, .projeto3 {
+    padding: 24px 40px;
+    background-color: var(--bg-vidro);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--borda-sutil);
+    color: white;
+    border-radius: 32px;
+}
+
+.projeto1 h3, .projeto2 h3, .projeto3 h3 {
+    margin-top: 0;
+    font-size: 1.4rem;
+}
+
+.secao-contato {
+    padding: 24px 40px;
+    background-color: var(--bg-vidro);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--borda-sutil);
+    color: white;
+    border-radius: 32px;
+    max-width: 1100px;
+    margin: 60px auto;
+}
